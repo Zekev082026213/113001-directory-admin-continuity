@@ -1,0 +1,24 @@
+[
+  {
+    "id": "exit-two",
+    "org": "co-op-a",
+    "subject": "p2",
+    "type": "exit",
+    "at": 40
+  },
+  {
+    "id": "exit-three",
+    "org": "co-op-a",
+    "subject": "p3",
+    "type": "exit",
+    "at": 41
+  },
+  {
+    "id": "candidate-a",
+    "org": "co-op-a",
+    "subject": "p4",
+    "type": "appoint",
+    "at": 42,
+    "accepted_at": null
+  }
+]

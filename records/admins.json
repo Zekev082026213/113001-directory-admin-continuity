@@ -1,0 +1,50 @@
+[
+  {
+    "id": "a-main",
+    "org": "co-op-a",
+    "person": "p1",
+    "account": "p1-office",
+    "effective": true,
+    "proof_until": 78
+  },
+  {
+    "id": "a-alias",
+    "org": "co-op-a",
+    "person": "p1",
+    "account": "p1-mobile",
+    "effective": true,
+    "proof_until": 76
+  },
+  {
+    "id": "a-second",
+    "org": "co-op-a",
+    "person": "p2",
+    "account": "p2-a",
+    "effective": true,
+    "proof_until": 64
+  },
+  {
+    "id": "a-third",
+    "org": "co-op-a",
+    "person": "p3",
+    "account": "p3-a",
+    "effective": true,
+    "proof_until": 69
+  },
+  {
+    "id": "b-shared",
+    "org": "co-op-b",
+    "person": "p2",
+    "account": "p2-b",
+    "effective": true,
+    "proof_until": 83
+  },
+  {
+    "id": "b-admin",
+    "org": "co-op-b",
+    "person": "p5",
+    "account": "p5-b",
+    "effective": true,
+    "proof_until": 82
+  }
+]

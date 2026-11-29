@@ -1,0 +1,23 @@
+[
+  {
+    "id": "r1",
+    "org": "co-op-a",
+    "person": "external-1",
+    "from_minute": 15,
+    "until": 80
+  },
+  {
+    "id": "r2",
+    "org": "co-op-a",
+    "person": "external-2",
+    "from_minute": 19,
+    "until": 84
+  },
+  {
+    "id": "r3",
+    "org": "co-op-b",
+    "person": "external-3",
+    "from_minute": 20,
+    "until": 83
+  }
+]
