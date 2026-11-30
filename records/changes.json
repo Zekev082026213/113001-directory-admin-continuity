@@ -4,14 +4,20 @@
     "org": "co-op-a",
     "subject": "p2",
     "type": "exit",
-    "at": 40
+    "at": 40,
+    "signatures": [],
+    "accepted_at": null,
+    "status": "pending"
   },
   {
     "id": "exit-three",
     "org": "co-op-a",
     "subject": "p3",
     "type": "exit",
-    "at": 41
+    "at": 41,
+    "signatures": [],
+    "accepted_at": null,
+    "status": "pending"
   },
   {
     "id": "candidate-a",
@@ -19,6 +25,8 @@
     "subject": "p4",
     "type": "appoint",
     "at": 42,
-    "accepted_at": null
+    "signatures": [],
+    "accepted_at": null,
+    "status": "pending"
   }
 ]

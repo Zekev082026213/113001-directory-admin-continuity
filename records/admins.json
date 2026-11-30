@@ -32,6 +32,24 @@
     "proof_until": 69
   },
   {
+    "id": "a-candidate",
+    "org": "co-op-a",
+    "person": "p4",
+    "account": "p4-a",
+    "effective": true,
+    "proof_until": 88,
+    "granted_at": null
+  },
+  {
+    "id": "a-candidate-alt",
+    "org": "co-op-a",
+    "person": "p4",
+    "account": "p4-alt",
+    "effective": true,
+    "proof_until": 86,
+    "granted_at": null
+  },
+  {
     "id": "b-shared",
     "org": "co-op-b",
     "person": "p2",
